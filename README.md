@@ -1,1 +1,1 @@
-# HTML5-test
+# Browser shooter test game
